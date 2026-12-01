@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=230&section=header&text=Matin%20Salehifar&desc=Extension%20Builder%20%7C%20Full-Stack%20Developer%20%7C%20Bots%20%26%20AI&fontSize=48&descSize=17&fontColor=ffffff&fontAlignY=38&descAlignY=60" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=230&section=header&text=Matin%20Salehifar&desc=Extension%20Builder%20%7C%20Full-Stack%20Developer%20%7C%20Bots%20and%20AI&fontSize=48&descSize=17&fontColor=ffffff&fontAlignY=38&descAlignY=60" alt="header" />
 </p>
-
 
 
 <p align="center">
