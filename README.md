@@ -58,7 +58,7 @@ I turn small, annoying problems into small, fast, polished tools — and ship th
 | 🧠 **Obsidian-ready**            | Optional YAML frontmatter, strip images & media to save tokens    |
 
 **Stack:** React · Vite · Tailwind · Mozilla Readability · Turndown · Manifest V3
-🔗 [Source](https://github.com/YOUR_USERNAME/YOUR_MONOREPO) · [Chrome Web Store](https://chromewebstore.google.com/) <!-- replace with your store link -->
+🔗 [Source](https://github.com/Baseryn/monorepo-extension) · Chrome Web Store (Coming soon...) <!-- replace with your store link -->
 
 ---
 
